@@ -1,8 +1,10 @@
 ### Install some things...
 Install [Ruby](https://stackify.com/install-ruby-on-windows-everything-you-need-to-get-going/) 
 - Follow this page until *Ready to rock Ruby on Windows!*
+
 Install [Node](https://nodejs.org/en/download/)
 - The latest version is fine
+
 Install [Github Desktop](https://desktop.github.com/) or another text editor
 
 Install [bundler](http://bundler.io/) ruby gem
