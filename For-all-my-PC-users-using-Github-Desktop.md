@@ -13,10 +13,14 @@ Open Command prompt and install with the command
 `$ gem install bundler`
 Restart computer
 
-Open Github Desktop
-Clone this repo
-Open the command prompt
-Change into repo directory - `cd \Documents\GitHub\x-carve-instructions`
-Run `bundle install` to install gems
-`bundle exec jekyll serve` - Serve site locally using Jekyll
-Go to `http://localhost:4000` in browser
+
+***
+
+
+- Open Github Desktop
+- Clone this repo
+- Open the command prompt
+- Change into repo directory - `cd \Documents\GitHub\x-carve-instructions`
+- Run `bundle install` to install gems
+- `bundle exec jekyll serve` - Serve site locally using Jekyll
+- Go to `http://localhost:4000` in browser
