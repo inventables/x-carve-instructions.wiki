@@ -11,6 +11,7 @@ Install [bundler](http://bundler.io/) ruby gem
 OR
 Open Command prompt and install with the command
 `$ gem install bundler`
+
 Restart computer
 
 
