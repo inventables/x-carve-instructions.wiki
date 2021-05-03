@@ -1,6 +1,6 @@
 ### How to add a new instructions page
 
-1. Add a new folder (ex: step 12). <br>
+1. Add a new folder (ex: step 6). <br>
 2. Add .md file (ex: step6.md). <br>
 3. Find a previous step and Copy/paste first 4 lines. <br>
 4. Edit as needed. <br>
